@@ -34,7 +34,7 @@ const DEFAULT_SERVICES: PublicServiceItem[] = [
         duration: 90,
         price: 180,
         gender: 'unisex',
-        image: 'https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=600&q=80',
+        image: '/service-photos/balayage.webp',
     },
     {
         _id: 's2',
@@ -44,7 +44,7 @@ const DEFAULT_SERVICES: PublicServiceItem[] = [
         duration: 60,
         price: 140,
         gender: 'female',
-        image: 'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=600&q=80',
+        image: '/service-photos/gold-facial.webp',
     },
     {
         _id: 's3',
@@ -54,7 +54,7 @@ const DEFAULT_SERVICES: PublicServiceItem[] = [
         duration: 75,
         price: 120,
         gender: 'unisex',
-        image: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=600&q=80',
+        image: '/service-photos/aromatherapy-massage.webp',
     },
     {
         _id: 's4',
@@ -64,7 +64,7 @@ const DEFAULT_SERVICES: PublicServiceItem[] = [
         duration: 45,
         price: 65,
         gender: 'unisex',
-        image: 'https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=600&q=80',
+        image: '/service-photos/gel-pedicure.webp',
     },
 ];
 
